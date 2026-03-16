@@ -4,8 +4,11 @@
 // BASE : http://localhost/lingzbarber/
 // ============================================================
 
-define('APP_NAME',   'Lingz BarberCut');
-define('BASE_URL',   'http://localhost/lingzbarber'); // Pas de slash final
+define('APP_NAME',      'Lingz Barber Cut');
+define('SALON_PHONE',   '+221 78 831 14 30');
+define('SALON_WA',      '221788311430');
+define('SALON_ADDRESS', 'Keur Massar, Cité Ainoumady, Dakar, Sénégal');
+define('BASE_URL',   ''); // Mettre l'URL de production ici, ex: https://monsite.com
 define('APP_URL',    BASE_URL);                       // alias rétrocompat
 define('SESSION_NAME', 'lingz_admin_session');
 define('HASH_COST',    12);
