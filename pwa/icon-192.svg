@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <rect width="192" height="192" rx="40" fill="#0A0A0A"/>
+  <rect width="192" height="192" rx="40" fill="url(#grad)"/>
+  <defs>
+    <linearGradient id="grad" x1="0" y1="0" x2="192" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B6020"/>
+      <stop offset="100%" stop-color="#C9913A"/>
+    </linearGradient>
+  </defs>
+  <!-- Scissors icon -->
+  <g fill="none" stroke="#000" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Blade 1 -->
+    <line x1="96" y1="96" x2="60" y2="48"/>
+    <circle cx="52" cy="40" r="14" fill="#000" stroke="none"/>
+    <!-- Blade 2 -->
+    <line x1="96" y1="96" x2="132" y2="48"/>
+    <circle cx="140" cy="40" r="14" fill="#000" stroke="none"/>
+    <!-- Handle 1 -->
+    <line x1="96" y1="96" x2="68" y2="152"/>
+    <ellipse cx="60" cy="162" rx="12" ry="16" fill="#000" stroke="none"/>
+    <!-- Handle 2 -->
+    <line x1="96" y1="96" x2="124" y2="152"/>
+    <ellipse cx="132" cy="162" rx="12" ry="16" fill="#000" stroke="none"/>
+    <!-- Screw -->
+    <circle cx="96" cy="96" r="6" fill="#000" stroke="none"/>
+  </g>
+  <!-- Text -->
+  <text x="96" y="188" font-family="Arial Black, sans-serif" font-size="11" font-weight="900" fill="#000" text-anchor="middle" letter-spacing="1">LBC</text>
+</svg>

@@ -1,0 +1,7 @@
+Options -Indexes
+
+# Interdire accès direct au dossier includes
+<FilesMatch "^includes">
+    Order allow,deny
+    Deny from all
+</FilesMatch>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0A0A0A">
+<title>Hors ligne — Lingz BarberCut</title>
+<style>
+:root{--gold:#C9913A;--gold-light:#E8C06A;--bg:#0A0A0A;--bg-border:#252525;--text:#F0EDE8;--text-muted:#7A7570;--font-ui:'Syne',sans-serif;--font-display:'Cormorant Garamond',serif}
+*{box-sizing:border-box;margin:0;padding:0}
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;1,300&family=Syne:wght@700;800&display=swap');
+body{font-family:sans-serif;background:var(--bg);color:var(--text);min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:40px 20px}
+.logo-icon{width:56px;height:56px;background:linear-gradient(135deg,var(--gold),var(--gold-light));border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:28px;margin:0 auto 16px}
+h1{font-size:2rem;font-weight:300;color:var(--text);margin-bottom:8px}
+p{color:var(--text-muted);margin-bottom:28px;font-size:.9rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 28px;border-radius:10px;font-size:.85rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;text-decoration:none;cursor:pointer;border:none;min-height:48px;background:linear-gradient(135deg,var(--gold),var(--gold-light));color:#000;margin-bottom:10px;width:100%;max-width:280px}
+.btn-outline{background:transparent;color:var(--text);border:1px solid var(--bg-border)}
+</style>
+</head>
+<body>
+<div>
+  <div class="logo-icon">✂️</div>
+  <h1>Pas de connexion</h1>
+  <p>Vérifiez votre connexion internet et réessayez.</p>
+  <button class="btn" onclick="window.location.reload()">🔄 Réessayer</button>
+  <div style="margin-top:8px">
+    <a href="index.php" class="btn btn-outline">← Accueil</a>
+  </div>
+</div>
+</body>
+</html>
